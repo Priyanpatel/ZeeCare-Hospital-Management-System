@@ -1,4 +1,4 @@
-# MediCare – Hospital Management System
+# ZeeCare – Hospital Management System
 
 A web-based Hospital Management System built using the MERN stack to simplify hospital operations and appointment management.
 
