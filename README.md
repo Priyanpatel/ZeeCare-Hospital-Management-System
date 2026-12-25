@@ -90,4 +90,3 @@ GitHub: [Priyanpatel](https://github.com/Priyanpatel)
 
 ---
 
-⭐ If you find this project useful, consider giving it a star.
